@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TradeZella Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>TradeZella Online</h1>
+
+  <button id="addTradeBtn">➕ Add Trade</button>
+
+  <!-- Add Trade Form -->
+  <div id="tradeForm" class="hidden">
+    <label><input type="checkbox" id="isOption"> Option Trade</label>
+    <input type="date" id="date" placeholder="Trade Date">
+    <input type="text" id="symbol" placeholder="Symbol">
+    <input type="number" id="qty" placeholder="Quantity">
+    <input type="number" step="0.01" id="buy" placeholder="Buy Price">
+    <input type="number" step="0.01" id="sell" placeholder="Sell Price">
+    <input type="text" id="notes" placeholder="Notes">
+    <div id="optionFields" class="hidden">
+      <input type="text" id="strike" placeholder="Strike Price">
+      <select id="type">
+        <option value="call">Call</option>
+        <option value="put">Put</option>
+      </select>
+      <input type="date" id="expiry" placeholder="Expiration Date">
+    </div>
+    <button id="saveTradeBtn">Save Trade</button>
+  </div>
+
+  <!-- Calendar -->
+  <div id="calendarContainer">
+    <div id="dayNames"></div>
+    <div id="calendar"></div>
+  </div>
+
+  <!-- Monthly P/L Chart -->
+  <canvas id="pnlChart" he
